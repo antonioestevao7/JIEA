@@ -1,0 +1,157 @@
+@charset "UTF-8";
+
+@font-face{
+    font-family: Android;
+    src: url('../fontes/idroid.otf') format('opentype');
+    font-weight: normal;
+}
+
+:root{
+    
+    --fonte-destaque: 'Android', cursive; 
+    --fonte-padrao: Arial, Helvetica, sans-serif;
+}
+
+*{
+    margin:0px;
+    padding: 0px;
+}
+
+
+body{
+    background-image: linear-gradient(to right,white, #0051ff, rgb(0, 0, 0));
+    font-family: var(--fonte-padrao);    
+}
+
+header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-image: linear-gradient(45deg, rgba(0, 0, 0, 0.932), black, rgb(1, 1, 53) );
+    color: white;
+    padding-top: 20px;
+    margin: auto;
+    text-align: center;
+    z-index: 1000;
+}
+
+header h1{
+    color: rgb(55, 0, 255);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 2.1em;
+    font-weight: normal;
+    text-align: center;
+    text-shadow:1px 3px 2px #d4d4ee;
+
+}
+header img{
+    padding-bottom: 20px;
+    width: 90px;
+}
+
+nav{
+    padding-top: 150px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-image: linear-gradient(45deg, rgba(0, 0, 0, 0.932), black, rgb(1, 1, 53) );
+    font-size: 1.2em;
+    padding-bottom: 10px;
+    box-shadow: 1px 2px 4px black;
+    border-bottom-right-radius: 10px;
+    border-bottom-left-radius: 10px;
+}
+
+nav a{
+    text-decoration: none;
+    color: white;
+    padding: 10px;
+}
+
+nav a:hover{
+    background-color: #0000ff;
+    font-weight: bolder;
+    transition-duration: 0.5s;
+    border-radius: 10px;
+}
+
+main{
+    background-color: white;
+    min-width: 400px;
+    max-width: 1000px;
+    padding: 20px 20px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    margin-top: 500px;
+    margin: auto;
+}
+
+main h1{
+    padding-top: 230px;
+    font-family: var(--fonte-destaque);
+    color: #0000ff;
+    font-weight: normal;
+    font-size: 1.8em;
+    padding-left: 15px;
+
+}
+
+main h2{
+    margin-top: 30px;
+    padding-left:15px ;
+    font-family: var(--fonte-destaque);
+    background-image: linear-gradient(to right, rgba(86, 86, 192, 0.712), transparent);
+    color: #0000ff;
+    font-weight: normal;
+}
+
+main p{
+    text-align: justify;
+    text-indent: 30px;
+    line-height: 2em;
+    font-size: 1em;
+    margin: 15px 0px;
+}
+
+main aside{
+    background-color: #0086da;
+    border-radius: 15px;
+    padding-left: 10px;
+    box-shadow: 2px 3px 10px #000000b7;
+    margin-bottom: 30px;
+    padding-bottom: 10px;
+}
+
+aside h3{
+    color: beige;
+    font-size: 1.3em;
+    font-weight: normal;
+    background-color: #07418d;
+    margin-left:-10px ;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    padding-left: 10px ;
+}
+
+aside ul{
+    list-style-position: inside;
+    list-style-type:'\2714\00A0\00A0';
+}
+aside li{
+    font-weight: bold;  
+}
+
+footer {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.788));
+    color: whitesmoke;
+    text-align: center;
+    font-size: small;
+}
+
+abbr{
+    text-decoration:none"
+}
+
+
